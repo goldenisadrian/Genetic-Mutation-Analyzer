@@ -1,0 +1,17 @@
+# Virtual environment (each person creates their own: python -m venv .venv)
+.venv/
+
+# Full ClinVar download is too large for GitHub (458 MB, limit is 100 MB).
+# Download link: https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/
+data/variant_summary.txt.gz
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Word lock files created while the documentation is open
+~$*.docx
+
+# Editor settings
+.vscode/
+.idea/
